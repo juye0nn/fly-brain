@@ -1,0 +1,7 @@
+== 03:55:27 1) probe on brain.npz
+  MNhm03               MNhm03_R        R         vnc_motor  7.120000 11.620000  -4.500000  -5.510000
+
+-> results/rungs/conf_r0/v4.5_s215/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 03:56:16 gate v0=4.5 seed=215, max 340 min
+== 03:56:16 2) ride_slow_mu trace at v0=4.5
