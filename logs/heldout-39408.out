@@ -5,3 +5,9 @@ replay of /tmp/tmpnrve38br/decoder.json: upright 11.67 s (max 15.00,  46% finish
 replay of /tmp/tmpewhpx6mi/decoder.json: upright 11.98 s (max 15.00,  54% finish)  dist  52.2 m  |y| 2.01 m  v 4.50  bailed 0  pop 40,374 sp/s  464s
 {"riders": 48, "finished": 26, "bailed": 0, "left_road": 16, "fell": 6, "lateral_mean": 2.012084862217307, "lateral_median": 1.5876045227050781, "upright_mean": 11.983720699946085, "upright_max": 15.000247955322266, "offroad_m": 3.5}
 == /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r2_s5/v4.5_s215: vplus, v 5.0, seed 301
+replay of /tmp/tmpc03r7rvv/decoder.json: upright  9.27 s (max 15.00,  25% finish)  dist  45.6 m  |y| 3.04 m  v 5.00  bailed 0  pop 34,073 sp/s  468s
+{"riders": 48, "finished": 12, "bailed": 0, "left_road": 36, "fell": 0, "lateral_mean": 3.043698146007955, "lateral_median": 3.5029289722442627, "upright_mean": 9.271784782409668, "upright_max": 15.000247955322266, "offroad_m": 3.5}
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r2_s5/v4.5_s215: vminus, v 4.0, seed 301
+replay of /tmp/tmpzt8bej96/decoder.json: upright  6.24 s (max 11.86,   0% finish)  dist  23.5 m  |y| 2.25 m  v 4.00  bailed 0  pop 52,490 sp/s  325s
+{"riders": 48, "finished": 0, "bailed": 0, "left_road": 16, "fell": 32, "lateral_mean": 2.249811023978206, "lateral_median": 2.5833258628845215, "upright_mean": 6.235051977137725, "upright_max": 11.860176086425781, "offroad_m": 3.5}
+== done Sun Nov 29 04:37:34 PM PST 2026
